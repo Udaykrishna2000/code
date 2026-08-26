@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<title>MY First webpage</title>
+<?head>
+<body>
+<h1>
+welcome to my website<?H!>
+<he>
+hello my name is uday
+
+<?html<?>
+<he>
+p>email
+<button>
+<?button>
+<?body>
+</html>
